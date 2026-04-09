@@ -14,3 +14,4 @@ public class NarcissisticNumber {
         }
     }
 }
+modified fiel
